@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Grids</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      .wrapper {
+        display: grid;
+        grid-template-columns: 10% 30% 20% 30% 10%;
+        grid-column-gap: 1em;
+        grid-row-gap: 2em;
+      }
+      .wrapper > div {
+        background: #eee;
+        padding: 1em;
+      }
+
+      .wrapper > div:nth-child(odd) {
+        background: blue;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrapper">
+      <div>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis
+        consequatur exercitationem id natus reiciendis odit, placeat
+        consequuntur eos ullam quae ad quia, minus temporibus alias, animi
+        debitis et molestiae excepturi.
+      </div>
+      <div>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem
+        iure sunt est, vero deleniti et architecto, at recusandae nobis voluptas
+        assumenda? Placeat, provident non dolores odit, culpa soluta, autem aut
+        minus fugit assumenda ab voluptates dolorum! Vero impedit delectus ipsam
+        dolorum perferendis similique, dolorem distinctio, earum autem explicabo
+        architecto esse aliquam id quaerat odio tempora sit! Ratione error
+        necessitatibus nesciunt sit esse voluptatem voluptatibus provident velit
+        doloremque? Vitae ab inventore reiciendis officiis quos maxime, aut
+        consectetur sapiente, expedita consequatur quod!
+      </div>
+      <div>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis
+        consequatur exercitationem id natus reiciendis odit, placeat
+        consequuntur eos ullam quae ad quia, minus temporibus alias, animi
+        debitis et molestiae excepturi.
+      </div>
+      <div>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem
+        iure sunt est, vero deleniti et architecto, at recusandae nobis voluptas
+        assumenda? Placeat, provident non dolores odit, culpa soluta, autem aut
+        minus fugit assumenda ab voluptates dolorum! Vero impedit delectus ipsam
+        dolorum perferendis similique, dolorem distinctio, earum autem explicabo
+        architecto esse aliquam id quaerat odio tempora sit! Ratione error
+        necessitatibus nesciunt sit esse voluptatem voluptatibus provident velit
+        doloremque? Vitae ab inventore reiciendis officiis quos maxime, aut
+        consectetur sapiente, expedita consequatur quod!
+      </div>
+      <div>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem
+        iure sunt est, vero deleniti et architecto, at recusandae nobis voluptas
+        assumenda? Placeat, provident non dolores odit, culpa soluta, autem aut
+        minus fugit assumenda ab voluptates dolorum! Vero impedit delectus ipsam
+        dolorum perferendis similique, dolorem distinctio, earum autem explicabo
+        architecto esse aliquam id quaerat odio tempora sit! Ratione error
+        necessitatibus nesciunt sit esse voluptatem voluptatibus provident velit
+        doloremque? Vitae ab inventore reiciendis officiis quos maxime, aut
+        consectetur sapiente, expedita consequatur quod!
+      </div>
+      <div>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem
+        iure sunt est, vero deleniti et architecto, at recusandae nobis voluptas
+        assumenda? Placeat, provident non dolores odit, culpa soluta, autem aut
+        minus fugit assumenda ab voluptates dolorum! Vero impedit delectus ipsam
+        dolorum perferendis similique, dolorem distinctio, earum autem explicabo
+        architecto esse aliquam id quaerat odio tempora sit! Ratione error
+        necessitatibus nesciunt sit esse voluptatem voluptatibus provident velit
+        doloremque? Vitae ab inventore reiciendis officiis quos maxime, aut
+        consectetur sapiente, expedita consequatur quod!
+      </div>
+      <div>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem
+        iure sunt est, vero deleniti et architecto, at recusandae nobis voluptas
+        assumenda? Placeat, provident non dolores odit, culpa soluta, autem aut
+        minus fugit assumenda ab voluptates dolorum! Vero impedit delectus ipsam
+        dolorum perferendis similique, dolorem distinctio, earum autem explicabo
+        architecto esse aliquam id quaerat odio tempora sit! Ratione error
+        necessitatibus nesciunt sit esse voluptatem voluptatibus provident velit
+        doloremque? Vitae ab inventore reiciendis officiis quos maxime, aut
+        consectetur sapiente, expedita consequatur quod!
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .wrapper {
+        display: grid;
+        /* grid-template-columns: 1fr 4fr 1fr; */
+        grid-template-columns: repeat(4, 1fr);
+        grid-gap: 1em;
+        /* grid-auto-rows: 100px;*/ /*assigns height to the div*/
+        grid-auto-rows: minmax(100px, auto);
+      }
+      .wrapper > div {
+        background: #efcece;
+        padding: 1em;
+      }
+      .nested {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-gap: 1em;
+        grid-auto-rows: minmax(70px, auto);
+      }
+      .wrapper > div:nth-child(even) {
+        background: #b4aaaa;
+      }
+      .nested > div {
+        border: 2px solid black;
+        padding: 3em;
+      }
+
+      @media (max-width: 1024px) and (min-width: 768px) {
+        .wrapper {
+          grid-template-columns: repeat(4, 1fr);
+          background-color: rgb(157, 207, 207);
+        }
+      }
+
+      @media (max-width: 767px) {
+        .wrapper {
+          grid-template-columns: repeat(2, 1fr);
+          background-color: rgb(148, 72, 72);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrapper">
+      <div>Lorem ipsum dolor sit amet.</div>
+      <div>Lorem ipsum dolor sit amet.</div>
+      <div>Lorem ipsum dolor sit amet.</div>
+      <div>Lorem ipsum dolor sit amet.</div>
+      <div>Lorem ipsum dolor sit amet.</div>
+      <div>Lorem ipsum dolor sit amet.</div>
+      <div>Lorem ipsum dolor sit amet.</div>
+      <div>Lorem ipsum dolor sit amet.</div>
+      <div>Lorem ipsum dolor sit amet.</div>
+      <div>
+        <div class="nested">
+          <div>lorem</div>
+          <div>lorem</div>
+          <div>lorem</div>
+          <div>lorem</div>
+          <div>lorem</div>
+          <div>lorem</div>
+          <div>lorem</div>
+          <div>lorem</div>
+        </div>
+      </div>
+    </div>
+    <script>
+      let a = 5;
+    </script>
+  </body>
+</html>

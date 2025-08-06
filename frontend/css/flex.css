@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --primary-color: #d26740;
+  --secondary-color: #c2a8ba;
+  --accent-color: #ffffff;
+}
+.image-gallery {
+  background-color: var(--accent-color);
+}
+.images {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+.images img {
+  width: 200px;
+  background-color: #d26740;
+  height: 200px;
+  object-fit: cover;
+}
